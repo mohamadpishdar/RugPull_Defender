@@ -1,0 +1,955 @@
+number,label,standard_fold,near_duplicate_group,grouped_fold
+2,rug pull,3,0,3
+3,rug pull,4,1,0
+5,rug pull,1,2,2
+6,rug pull,2,3,0
+7,rug pull,0,4,1
+8,rug pull,3,5,1
+9,rug pull,0,5,1
+10,rug pull,2,6,0
+11,rug pull,0,7,1
+12,rug pull,0,8,0
+13,rug pull,0,9,3
+14,rug pull,4,10,2
+15,rug pull,3,11,1
+16,rug pull,1,12,0
+17,rug pull,0,13,1
+18,rug pull,1,14,4
+20,rug pull,0,15,4
+21,rug pull,0,15,4
+22,rug pull,4,16,3
+23,rug pull,4,17,2
+24,rug pull,4,18,1
+26,rug pull,4,19,2
+27,rug pull,0,20,0
+28,rug pull,1,21,3
+29,rug pull,4,21,3
+30,rug pull,3,17,2
+31,rug pull,4,17,2
+32,rug pull,1,22,3
+33,rug pull,0,23,2
+34,rug pull,2,24,3
+35,rug pull,1,25,4
+36,rug pull,3,26,4
+37,rug pull,1,27,3
+38,rug pull,4,28,2
+40,rug pull,2,29,0
+42,rug pull,0,30,4
+43,rug pull,4,31,3
+44,rug pull,4,32,3
+45,rug pull,0,17,2
+46,rug pull,1,33,1
+47,rug pull,3,17,2
+48,rug pull,0,34,2
+49,rug pull,0,35,4
+50,rug pull,4,36,4
+51,rug pull,2,37,3
+53,rug pull,0,38,2
+54,rug pull,4,38,2
+55,rug pull,4,11,1
+56,rug pull,2,39,1
+57,rug pull,1,39,1
+58,rug pull,1,40,2
+59,rug pull,1,40,2
+60,rug pull,1,41,2
+61,rug pull,0,41,2
+62,rug pull,1,42,4
+63,rug pull,2,43,1
+64,rug pull,4,44,0
+65,rug pull,4,45,2
+66,rug pull,0,46,4
+67,rug pull,4,47,0
+68,rug pull,4,23,2
+69,rug pull,0,48,3
+70,rug pull,2,23,2
+71,rug pull,2,49,0
+72,rug pull,0,23,2
+73,rug pull,3,23,2
+75,rug pull,3,33,1
+76,rug pull,4,50,4
+77,rug pull,2,51,1
+78,rug pull,1,52,1
+79,rug pull,4,53,0
+80,rug pull,3,54,0
+81,rug pull,2,55,4
+82,rug pull,3,56,3
+83,rug pull,4,57,0
+84,rug pull,3,23,2
+85,rug pull,0,58,3
+86,rug pull,0,59,1
+87,rug pull,1,59,1
+88,rug pull,1,60,4
+89,rug pull,3,61,3
+90,rug pull,1,62,1
+91,rug pull,1,17,2
+92,rug pull,4,63,4
+93,rug pull,0,64,2
+94,rug pull,2,64,2
+95,rug pull,2,65,2
+96,rug pull,2,17,2
+97,rug pull,1,23,2
+98,rug pull,0,19,2
+99,rug pull,3,23,2
+100,rug pull,0,66,1
+101,rug pull,0,67,0
+102,rug pull,1,67,0
+103,rug pull,4,68,4
+104,rug pull,2,23,2
+105,rug pull,0,69,1
+106,rug pull,3,70,1
+107,rug pull,1,23,2
+108,rug pull,2,71,4
+109,rug pull,2,72,0
+110,rug pull,3,23,2
+111,rug pull,1,23,2
+112,rug pull,3,63,4
+113,rug pull,4,73,2
+114,rug pull,4,74,0
+115,rug pull,3,75,1
+116,rug pull,3,76,3
+117,rug pull,2,54,0
+118,rug pull,1,77,1
+120,rug pull,3,78,4
+121,rug pull,1,73,2
+122,rug pull,0,63,4
+123,rug pull,3,79,3
+124,rug pull,4,63,4
+125,rug pull,1,63,4
+126,rug pull,1,23,2
+127,rug pull,4,73,2
+128,rug pull,2,63,4
+129,rug pull,4,80,1
+130,rug pull,3,81,0
+131,rug pull,0,82,3
+132,rug pull,4,83,1
+133,rug pull,1,23,2
+134,rug pull,1,84,4
+135,rug pull,3,85,4
+136,rug pull,1,17,2
+137,rug pull,0,86,2
+138,rug pull,0,59,1
+139,rug pull,2,87,0
+140,rug pull,0,87,0
+141,rug pull,0,88,2
+142,rug pull,1,89,4
+143,rug pull,1,90,0
+144,rug pull,0,56,3
+145,rug pull,4,56,3
+146,rug pull,0,91,2
+147,rug pull,3,9,3
+148,rug pull,3,92,1
+149,rug pull,0,93,4
+150,rug pull,0,94,4
+151,rug pull,4,92,1
+152,rug pull,4,95,3
+153,rug pull,2,96,0
+154,rug pull,2,97,3
+155,rug pull,4,98,4
+156,rug pull,2,99,0
+157,rug pull,0,100,0
+158,rug pull,3,101,1
+159,rug pull,0,102,3
+160,rug pull,0,103,2
+161,rug pull,3,104,1
+162,rug pull,1,10,2
+163,rug pull,0,105,3
+164,rug pull,3,106,0
+165,rug pull,2,107,0
+166,rug pull,1,14,4
+167,rug pull,2,108,0
+168,rug pull,2,109,2
+169,rug pull,4,110,3
+170,rug pull,3,111,4
+171,rug pull,2,87,0
+172,rug pull,2,110,3
+173,rug pull,4,112,1
+174,rug pull,3,113,1
+175,rug pull,1,114,3
+176,rug pull,0,10,2
+177,rug pull,4,115,2
+178,rug pull,0,116,1
+179,rug pull,0,117,2
+180,rug pull,2,118,4
+181,rug pull,0,119,3
+182,rug pull,2,48,3
+183,rug pull,4,97,3
+184,rug pull,3,120,4
+185,rug pull,3,48,3
+186,rug pull,3,48,3
+187,rug pull,3,48,3
+188,rug pull,3,121,1
+189,rug pull,3,48,3
+190,rug pull,2,122,3
+191,rug pull,4,123,2
+192,rug pull,4,124,0
+193,rug pull,0,121,1
+194,rug pull,1,48,3
+195,rug pull,3,48,3
+196,rug pull,2,48,3
+197,rug pull,3,48,3
+198,rug pull,2,125,2
+199,rug pull,4,126,4
+200,rug pull,1,127,3
+201,rug pull,1,128,4
+203,rug pull,3,129,3
+204,rug pull,1,129,3
+205,rug pull,1,130,2
+206,rug pull,2,131,4
+207,rug pull,2,132,0
+208,rug pull,2,133,3
+209,rug pull,2,19,2
+210,rug pull,3,134,2
+211,rug pull,4,135,2
+212,rug pull,4,136,4
+213,rug pull,4,137,1
+214,rug pull,0,101,1
+215,rug pull,1,135,2
+216,rug pull,1,134,2
+217,rug pull,2,138,2
+218,rug pull,0,139,4
+219,rug pull,4,140,2
+220,rug pull,0,140,2
+221,rug pull,1,141,2
+222,rug pull,3,142,1
+223,rug pull,0,143,3
+224,rug pull,2,144,1
+225,rug pull,2,145,3
+227,rug pull,2,146,0
+228,rug pull,2,147,1
+229,rug pull,0,148,1
+230,rug pull,2,143,3
+231,rug pull,0,143,3
+232,rug pull,3,149,1
+233,rug pull,1,119,3
+234,rug pull,4,150,0
+235,rug pull,4,151,1
+236,rug pull,0,152,4
+237,rug pull,3,134,2
+238,rug pull,2,152,4
+240,rug pull,2,153,3
+241,rug pull,4,152,4
+242,rug pull,3,154,3
+243,rug pull,3,138,2
+244,rug pull,1,155,4
+245,rug pull,1,156,1
+246,rug pull,2,157,3
+247,rug pull,4,158,3
+248,rug pull,3,159,4
+249,rug pull,1,160,1
+250,rug pull,0,161,3
+252,rug pull,0,162,4
+253,rug pull,1,163,4
+254,rug pull,4,164,0
+255,rug pull,0,164,0
+256,rug pull,0,76,3
+257,rug pull,2,165,1
+258,rug pull,1,166,4
+259,rug pull,0,167,1
+260,rug pull,2,168,2
+261,rug pull,2,76,3
+262,rug pull,2,169,0
+263,rug pull,4,170,4
+264,rug pull,1,171,2
+265,rug pull,2,172,3
+266,rug pull,4,173,2
+267,rug pull,2,174,3
+268,rug pull,0,174,3
+269,rug pull,1,175,2
+270,rug pull,2,176,4
+271,rug pull,2,177,4
+272,rug pull,2,178,4
+273,rug pull,0,179,1
+274,rug pull,0,180,2
+275,rug pull,3,181,3
+276,rug pull,4,182,4
+277,rug pull,3,10,2
+278,rug pull,0,183,0
+279,rug pull,0,165,1
+280,rug pull,4,184,1
+281,rug pull,4,163,4
+282,rug pull,0,185,2
+283,rug pull,4,158,3
+284,rug pull,3,186,0
+285,rug pull,3,101,1
+286,rug pull,3,187,0
+287,rug pull,2,188,1
+288,rug pull,1,189,4
+289,rug pull,0,190,4
+290,rug pull,3,121,1
+292,rug pull,0,191,4
+293,rug pull,1,192,4
+294,rug pull,0,193,1
+295,rug pull,1,194,2
+296,rug pull,1,195,2
+297,rug pull,4,87,0
+298,rug pull,1,196,4
+299,rug pull,4,197,4
+300,rug pull,2,198,3
+301,rug pull,1,198,3
+302,rug pull,4,199,3
+303,rug pull,4,200,1
+304,rug pull,4,201,3
+305,rug pull,0,202,2
+306,rug pull,2,203,3
+307,rug pull,1,204,3
+308,rug pull,3,204,3
+309,rug pull,1,205,1
+310,rug pull,1,186,0
+311,rug pull,1,204,3
+312,rug pull,4,204,3
+313,rug pull,2,206,3
+314,rug pull,4,207,1
+315,rug pull,2,207,1
+316,rug pull,0,208,4
+317,rug pull,3,165,1
+318,rug pull,0,200,1
+319,rug pull,3,119,3
+320,rug pull,4,209,0
+321,rug pull,0,210,3
+322,rug pull,3,211,0
+323,rug pull,3,212,0
+324,rug pull,4,213,2
+325,rug pull,1,214,1
+326,rug pull,2,215,3
+327,rug pull,2,216,4
+328,rug pull,2,217,2
+329,rug pull,3,121,1
+330,rug pull,0,48,3
+331,rug pull,3,48,3
+332,rug pull,0,48,3
+333,rug pull,1,121,1
+334,rug pull,2,218,3
+335,rug pull,2,219,4
+336,rug pull,4,220,3
+337,rug pull,0,221,4
+338,rug pull,0,222,3
+339,rug pull,3,223,1
+340,rug pull,2,224,2
+341,rug pull,2,225,1
+342,rug pull,4,226,0
+343,rug pull,2,221,4
+344,rug pull,1,48,3
+345,rug pull,2,121,1
+346,rug pull,4,121,1
+347,rug pull,4,121,1
+348,rug pull,0,48,3
+349,rug pull,3,121,1
+350,rug pull,2,121,1
+351,rug pull,1,48,3
+352,rug pull,2,121,1
+353,rug pull,1,121,1
+354,rug pull,3,121,1
+355,rug pull,4,48,3
+356,rug pull,1,121,1
+357,rug pull,3,121,1
+358,rug pull,2,196,4
+359,rug pull,2,121,1
+360,rug pull,4,227,4
+361,rug pull,1,228,0
+362,rug pull,4,229,2
+363,rug pull,0,230,4
+364,rug pull,1,231,2
+365,rug pull,1,232,1
+366,rug pull,3,233,2
+367,rug pull,0,121,1
+368,rug pull,2,121,1
+369,rug pull,2,121,1
+370,rug pull,2,48,3
+371,rug pull,3,234,0
+372,rug pull,1,235,3
+373,rug pull,1,121,1
+374,rug pull,1,121,1
+375,rug pull,2,48,3
+376,rug pull,2,236,0
+379,rug pull,3,237,1
+380,rug pull,4,238,3
+381,rug pull,4,226,0
+382,rug pull,3,239,4
+383,rug pull,1,240,3
+384,rug pull,4,241,2
+385,rug pull,1,226,0
+386,rug pull,2,10,2
+387,rug pull,0,242,2
+388,rug pull,1,243,3
+389,rug pull,1,243,3
+390,rug pull,4,10,2
+391,rug pull,3,10,2
+392,rug pull,3,10,2
+393,rug pull,4,10,2
+394,rug pull,3,10,2
+395,rug pull,4,244,0
+396,rug pull,3,245,0
+397,rug pull,3,246,3
+398,rug pull,4,244,0
+399,rug pull,2,247,0
+400,rug pull,4,248,0
+401,rug pull,4,249,2
+402,rug pull,3,124,0
+403,rug pull,0,131,4
+404,rug pull,1,250,3
+405,rug pull,3,251,3
+406,rug pull,3,252,3
+407,rug pull,3,97,3
+408,rug pull,3,45,2
+410,rug pull,1,253,2
+411,rug pull,4,254,0
+412,rug pull,1,45,2
+413,rug pull,2,255,3
+415,rug pull,1,256,1
+418,rug pull,3,257,2
+419,rug pull,1,258,4
+420,rug pull,4,259,2
+421,rug pull,2,260,3
+422,rug pull,1,261,0
+423,rug pull,0,262,1
+424,rug pull,1,76,3
+425,rug pull,4,263,0
+427,rug pull,3,263,0
+428,rug pull,1,131,4
+430,rug pull,3,18,1
+432,rug pull,1,264,2
+433,rug pull,4,265,4
+434,rug pull,2,266,0
+435,rug pull,4,267,2
+436,rug pull,0,268,4
+437,rug pull,0,269,2
+438,rug pull,4,270,2
+439,rug pull,3,190,4
+440,rug pull,1,271,1
+441,rug pull,4,272,3
+442,rug pull,0,273,1
+443,rug pull,1,274,0
+444,rug pull,0,274,0
+445,rug pull,2,275,2
+446,rug pull,0,276,1
+447,rug pull,2,277,2
+448,rug pull,1,253,2
+450,rug pull,1,278,1
+451,rug pull,0,279,2
+452,rug pull,0,279,2
+453,rug pull,0,280,3
+454,rug pull,1,281,0
+455,rug pull,1,282,3
+456,rug pull,1,283,1
+457,rug pull,3,284,2
+458,rug pull,4,285,2
+459,rug pull,1,76,3
+460,rug pull,4,286,0
+461,rug pull,0,102,3
+462,rug pull,0,287,2
+464,rug pull,4,119,3
+465,rug pull,2,288,2
+467,rug pull,1,289,1
+468,rug pull,3,290,4
+469,rug pull,4,291,4
+470,rug pull,0,291,4
+471,rug pull,4,292,0
+472,rug pull,4,293,0
+473,rug pull,1,294,1
+474,rug pull,3,295,2
+475,rug pull,2,45,2
+476,rug pull,2,296,4
+477,rug pull,3,297,1
+478,rug pull,2,296,4
+479,rug pull,1,298,0
+480,rug pull,0,299,0
+481,rug pull,2,300,0
+482,rug pull,4,166,4
+483,rug pull,4,19,2
+484,rug pull,3,134,2
+485,rug pull,0,301,2
+486,rug pull,1,302,1
+487,rug pull,3,303,4
+488,rug pull,4,303,4
+489,rug pull,4,304,4
+490,rug pull,1,302,1
+491,rug pull,2,305,1
+492,rug pull,1,306,3
+493,rug pull,0,302,1
+494,rug pull,2,307,0
+495,rug pull,1,308,1
+496,rug pull,0,309,0
+497,rug pull,3,310,2
+498,rug pull,0,302,1
+499,rug pull,0,303,4
+500,rug pull,3,304,4
+501,rug pull,2,304,4
+502,rug pull,2,304,4
+503,rug pull,1,304,4
+504,rug pull,1,255,3
+505,rug pull,0,311,4
+506,rug pull,4,312,4
+507,rug pull,4,313,4
+508,rug pull,1,186,0
+509,rug pull,4,186,0
+510,rug pull,2,314,2
+511,rug pull,3,186,0
+512,rug pull,2,186,0
+513,rug pull,3,186,0
+514,rug pull,3,186,0
+515,rug pull,4,186,0
+516,rug pull,1,186,0
+517,rug pull,0,315,2
+518,rug pull,3,186,0
+519,rug pull,1,186,0
+520,rug pull,4,186,0
+521,rug pull,0,186,0
+522,rug pull,0,186,0
+523,rug pull,1,186,0
+524,rug pull,0,186,0
+525,rug pull,4,186,0
+526,rug pull,3,186,0
+527,rug pull,1,186,0
+528,rug pull,1,186,0
+529,rug pull,0,186,0
+530,rug pull,2,186,0
+531,rug pull,2,186,0
+532,rug pull,2,186,0
+533,rug pull,3,186,0
+534,rug pull,3,186,0
+535,rug pull,4,316,4
+536,rug pull,2,316,4
+537,rug pull,1,317,4
+538,rug pull,1,318,1
+539,rug pull,3,319,1
+540,rug pull,3,320,4
+541,rug pull,0,321,1
+544,rug pull,4,322,4
+545,rug pull,0,323,3
+546,rug pull,1,324,1
+547,rug pull,0,325,0
+548,rug pull,4,326,4
+549,rug pull,3,327,0
+550,rug pull,3,328,1
+551,rug pull,3,329,2
+552,rug pull,0,330,0
+553,rug pull,2,331,0
+554,rug pull,2,332,3
+555,rug pull,2,333,2
+556,rug pull,0,334,0
+557,rug pull,2,334,0
+559,rug pull,2,335,1
+560,rug pull,1,336,2
+561,rug pull,4,337,0
+562,rug pull,4,338,1
+564,rug pull,4,339,4
+565,rug pull,2,340,0
+566,rug pull,4,341,1
+567,rug pull,1,342,4
+568,rug pull,3,342,4
+569,rug pull,4,332,3
+571,rug pull,3,343,3
+573,rug pull,2,335,1
+574,rug pull,0,344,4
+575,rug pull,2,345,0
+576,rug pull,3,346,2
+577,rug pull,1,347,0
+578,rug pull,2,348,0
+579,rug pull,1,349,3
+582,rug pull,4,350,1
+583,rug pull,2,347,0
+584,rug pull,2,351,1
+585,rug pull,1,352,0
+586,rug pull,0,196,4
+587,rug pull,3,196,4
+588,rug pull,0,196,4
+589,rug pull,3,196,4
+590,rug pull,2,196,4
+591,rug pull,1,196,4
+592,rug pull,3,196,4
+593,rug pull,1,196,4
+594,rug pull,0,196,4
+595,rug pull,0,196,4
+596,rug pull,0,196,4
+597,rug pull,2,196,4
+598,rug pull,3,196,4
+599,rug pull,0,196,4
+600,legitimate,0,353,4
+601,legitimate,4,354,3
+602,legitimate,1,355,0
+604,legitimate,1,356,4
+605,legitimate,1,356,4
+606,legitimate,2,356,4
+607,legitimate,1,119,3
+608,legitimate,0,357,4
+609,legitimate,2,119,3
+610,legitimate,4,358,4
+611,legitimate,0,359,1
+612,legitimate,1,251,3
+613,legitimate,1,360,2
+614,legitimate,2,361,3
+615,legitimate,0,10,2
+616,legitimate,3,362,4
+617,legitimate,3,363,3
+618,legitimate,0,364,4
+619,legitimate,4,365,0
+621,legitimate,2,366,0
+622,legitimate,3,356,4
+623,legitimate,4,367,3
+624,legitimate,2,368,4
+625,legitimate,2,340,0
+626,legitimate,4,369,3
+627,legitimate,3,370,4
+628,legitimate,1,371,4
+629,legitimate,2,372,1
+630,legitimate,1,373,2
+631,legitimate,1,374,3
+632,legitimate,1,375,3
+633,legitimate,4,376,4
+634,legitimate,2,377,1
+635,legitimate,3,378,4
+636,legitimate,2,378,4
+638,legitimate,4,379,0
+639,legitimate,2,209,0
+641,legitimate,4,380,2
+642,legitimate,2,381,1
+643,legitimate,4,382,2
+644,legitimate,4,383,1
+645,legitimate,4,384,4
+646,legitimate,3,385,3
+647,legitimate,3,101,1
+648,legitimate,3,101,1
+649,legitimate,3,314,2
+650,legitimate,4,386,4
+651,legitimate,0,387,2
+652,legitimate,0,388,4
+653,legitimate,1,388,4
+654,legitimate,3,389,0
+655,legitimate,0,390,1
+656,legitimate,2,391,1
+657,legitimate,4,392,2
+658,legitimate,0,131,4
+659,legitimate,1,393,0
+660,legitimate,2,394,2
+661,legitimate,2,9,3
+662,legitimate,3,395,2
+663,legitimate,0,396,2
+664,legitimate,2,397,2
+665,legitimate,0,314,2
+666,legitimate,2,398,1
+667,legitimate,4,399,0
+668,legitimate,0,243,3
+669,legitimate,0,400,3
+670,legitimate,3,393,0
+671,legitimate,0,121,1
+672,legitimate,0,401,3
+673,legitimate,4,402,4
+674,legitimate,2,403,1
+675,legitimate,2,251,3
+676,legitimate,4,404,2
+677,legitimate,3,97,3
+678,legitimate,0,405,0
+679,legitimate,2,406,1
+680,legitimate,3,407,0
+681,legitimate,3,408,4
+682,legitimate,0,245,0
+683,legitimate,4,409,1
+684,legitimate,2,119,3
+685,legitimate,2,410,2
+686,legitimate,2,411,3
+687,legitimate,3,314,2
+688,legitimate,0,251,3
+689,legitimate,4,412,1
+690,legitimate,0,413,2
+691,legitimate,2,414,0
+692,legitimate,3,356,4
+694,legitimate,1,251,3
+695,legitimate,0,415,0
+696,legitimate,3,416,1
+697,legitimate,0,417,0
+698,legitimate,3,418,4
+699,legitimate,4,419,3
+700,legitimate,0,420,1
+701,legitimate,1,421,3
+702,legitimate,2,376,4
+703,legitimate,4,422,0
+704,legitimate,3,119,3
+705,legitimate,1,423,0
+706,legitimate,3,424,2
+707,legitimate,3,425,3
+708,legitimate,3,426,2
+709,legitimate,3,427,2
+710,legitimate,4,428,1
+711,legitimate,1,429,1
+712,legitimate,1,430,4
+713,legitimate,1,431,4
+714,legitimate,0,429,1
+715,legitimate,0,432,4
+716,legitimate,1,433,0
+717,legitimate,1,434,3
+718,legitimate,2,435,2
+719,legitimate,0,436,4
+720,legitimate,4,437,0
+721,legitimate,2,251,3
+723,legitimate,1,45,2
+724,legitimate,3,438,0
+725,legitimate,2,439,1
+726,legitimate,3,119,3
+727,legitimate,4,440,1
+729,legitimate,1,229,2
+730,legitimate,3,441,3
+731,legitimate,1,229,2
+732,legitimate,1,442,0
+733,legitimate,1,251,3
+734,legitimate,3,443,3
+735,legitimate,4,444,2
+737,legitimate,1,101,1
+738,legitimate,3,445,0
+739,legitimate,3,446,0
+740,legitimate,1,447,1
+741,legitimate,2,448,1
+742,legitimate,3,101,1
+743,legitimate,0,449,4
+744,legitimate,1,10,2
+745,legitimate,2,450,1
+746,legitimate,2,451,2
+747,legitimate,0,452,3
+748,legitimate,3,453,2
+749,legitimate,1,10,2
+750,legitimate,1,454,1
+751,legitimate,0,455,0
+752,legitimate,1,456,0
+753,legitimate,2,457,1
+754,legitimate,0,458,2
+755,legitimate,0,459,1
+756,legitimate,2,380,2
+757,legitimate,0,460,2
+758,legitimate,3,356,4
+759,legitimate,2,80,1
+760,legitimate,4,461,4
+761,legitimate,3,462,4
+762,legitimate,3,463,1
+763,legitimate,2,190,4
+764,legitimate,3,464,0
+765,legitimate,4,465,0
+766,legitimate,4,466,1
+767,legitimate,0,467,4
+768,legitimate,2,468,2
+769,legitimate,1,26,4
+770,legitimate,3,457,1
+771,legitimate,0,469,4
+772,legitimate,4,101,1
+773,legitimate,2,470,1
+774,legitimate,4,471,0
+775,legitimate,0,472,4
+776,legitimate,4,417,0
+777,legitimate,1,473,3
+778,legitimate,1,474,1
+779,legitimate,1,475,1
+780,legitimate,0,101,1
+781,legitimate,3,476,3
+782,legitimate,1,10,2
+783,legitimate,2,477,1
+784,legitimate,3,374,3
+785,legitimate,4,478,1
+786,legitimate,4,380,2
+787,legitimate,3,479,0
+788,legitimate,4,480,4
+789,legitimate,2,481,2
+790,legitimate,3,482,0
+791,legitimate,1,483,2
+792,legitimate,1,484,3
+793,legitimate,0,485,4
+794,legitimate,4,486,0
+795,legitimate,4,369,3
+796,legitimate,3,487,4
+797,legitimate,4,488,2
+798,legitimate,3,489,4
+799,legitimate,0,490,2
+800,legitimate,1,491,3
+801,legitimate,0,492,1
+802,legitimate,4,493,0
+803,legitimate,3,494,3
+804,legitimate,2,495,2
+805,legitimate,1,496,0
+806,legitimate,4,497,2
+808,legitimate,3,356,4
+809,legitimate,1,498,3
+810,legitimate,3,397,2
+811,legitimate,1,434,3
+812,legitimate,2,499,2
+813,legitimate,4,500,3
+814,legitimate,4,380,2
+815,legitimate,0,229,2
+816,legitimate,4,101,1
+817,legitimate,2,501,1
+818,legitimate,4,502,4
+819,legitimate,0,503,4
+820,legitimate,0,504,4
+821,legitimate,3,505,2
+822,legitimate,3,506,3
+823,legitimate,3,507,0
+824,legitimate,0,101,1
+825,legitimate,3,508,1
+826,legitimate,2,190,4
+827,legitimate,1,131,4
+828,legitimate,2,509,0
+829,legitimate,0,510,4
+830,legitimate,0,511,1
+831,legitimate,1,512,2
+832,legitimate,3,513,4
+833,legitimate,4,514,4
+834,legitimate,2,515,0
+835,legitimate,1,516,1
+836,legitimate,4,517,1
+837,legitimate,1,482,0
+838,legitimate,3,518,2
+839,legitimate,0,519,1
+840,legitimate,3,10,2
+841,legitimate,2,520,4
+842,legitimate,3,521,0
+843,legitimate,2,417,0
+844,legitimate,4,522,4
+845,legitimate,2,523,1
+846,legitimate,4,524,3
+847,legitimate,0,525,4
+848,legitimate,1,526,1
+849,legitimate,0,527,3
+850,legitimate,1,528,4
+851,legitimate,4,529,3
+852,legitimate,2,530,4
+853,legitimate,3,531,3
+854,legitimate,1,7,1
+855,legitimate,4,532,2
+857,legitimate,1,533,4
+858,legitimate,0,190,4
+859,legitimate,2,534,0
+860,legitimate,4,535,0
+861,legitimate,0,536,0
+862,legitimate,4,537,1
+863,legitimate,0,538,0
+864,legitimate,1,539,0
+865,legitimate,3,251,3
+866,legitimate,1,457,1
+867,legitimate,4,245,0
+868,legitimate,4,540,2
+869,legitimate,0,356,4
+870,legitimate,0,541,2
+871,legitimate,4,380,2
+872,legitimate,1,359,1
+873,legitimate,3,542,3
+874,legitimate,0,543,0
+875,legitimate,1,544,2
+876,legitimate,1,545,4
+877,legitimate,1,97,3
+878,legitimate,3,546,4
+879,legitimate,4,547,4
+880,legitimate,0,294,1
+881,legitimate,3,548,0
+882,legitimate,3,10,2
+883,legitimate,2,549,3
+884,legitimate,2,550,1
+885,legitimate,4,551,4
+886,legitimate,1,10,2
+887,legitimate,0,552,3
+888,legitimate,3,553,0
+889,legitimate,1,554,3
+890,legitimate,4,555,0
+891,legitimate,3,556,0
+892,legitimate,4,557,3
+893,legitimate,3,446,0
+894,legitimate,0,446,0
+895,legitimate,2,558,2
+896,legitimate,3,559,0
+897,legitimate,1,251,3
+898,legitimate,4,45,2
+899,legitimate,0,560,3
+900,legitimate,0,561,1
+901,legitimate,2,562,0
+902,legitimate,3,10,2
+903,legitimate,2,563,2
+904,legitimate,2,564,3
+905,legitimate,4,7,1
+906,legitimate,2,565,0
+907,legitimate,2,190,4
+908,legitimate,0,566,3
+909,legitimate,4,567,4
+910,legitimate,0,568,2
+911,legitimate,2,569,2
+912,legitimate,2,570,4
+913,legitimate,4,571,0
+914,legitimate,1,572,2
+916,legitimate,4,573,4
+917,legitimate,0,574,0
+918,legitimate,1,575,2
+919,legitimate,3,245,0
+920,legitimate,2,209,0
+921,legitimate,0,576,2
+922,legitimate,1,577,2
+923,legitimate,3,578,0
+924,legitimate,0,579,3
+925,legitimate,4,580,3
+927,legitimate,0,190,4
+928,legitimate,3,581,4
+929,legitimate,2,560,3
+930,legitimate,0,582,3
+931,legitimate,0,583,0
+932,legitimate,1,584,4
+933,legitimate,2,10,2
+934,legitimate,2,585,3
+935,legitimate,2,586,3
+936,legitimate,4,587,1
+937,legitimate,2,588,1
+938,legitimate,2,453,2
+939,legitimate,0,589,1
+940,legitimate,1,190,4
+941,legitimate,3,590,2
+942,legitimate,4,446,0
+943,legitimate,4,591,0
+944,legitimate,1,592,1
+945,legitimate,4,45,2
+946,legitimate,0,593,4
+947,legitimate,4,594,1
+948,legitimate,1,7,1
+949,legitimate,1,595,1
+950,legitimate,3,380,2
+951,legitimate,2,380,2
+952,legitimate,2,417,0
+953,legitimate,4,251,3
+954,legitimate,0,596,1
+955,legitimate,3,131,4
+956,legitimate,1,597,4
+957,legitimate,0,598,3
+958,legitimate,4,393,0
+959,legitimate,2,380,2
+960,legitimate,3,10,2
+961,legitimate,4,599,0
+962,legitimate,2,515,0
+963,legitimate,1,600,1
+964,legitimate,0,380,2
+965,legitimate,0,374,3
+966,legitimate,4,380,2
+967,legitimate,2,601,4
+968,legitimate,1,602,0
+969,legitimate,2,101,1
+970,legitimate,2,603,3
+971,legitimate,4,604,2
+972,legitimate,3,605,3
+973,legitimate,3,606,3
+974,legitimate,0,607,4
+975,legitimate,3,374,3
+976,legitimate,1,608,4
+977,legitimate,3,609,1
+978,legitimate,2,610,1
+979,legitimate,4,611,0
+980,legitimate,1,612,2
+981,legitimate,4,613,2
+982,legitimate,4,101,1
+983,legitimate,4,614,0
+984,legitimate,1,615,1
+985,legitimate,4,616,1
+986,legitimate,2,617,2
+987,legitimate,0,199,3
+988,legitimate,0,446,0
+989,legitimate,2,434,3
+990,legitimate,1,245,0
+991,legitimate,3,618,3
+992,legitimate,2,619,2
+993,legitimate,2,620,0
+994,legitimate,1,621,0
+995,legitimate,2,622,2
+996,legitimate,0,380,2
+997,legitimate,2,623,1
+998,legitimate,3,624,4
+999,legitimate,0,625,3
+1000,legitimate,0,229,2

@@ -1,0 +1,62 @@
+GroupID,Artifact,HiddenMint,LeakingToken,LimitingSell,RugPull,Timeout
+1001,BFGToken,1.0,0.0,0.0,True,False
+1002,ElephantDollar,0.0,0.0,0.0,False,False
+1003,no hex file,,,,False,
+1004,Banana,0.0,0.0,0.0,False,False
+1005,no hex file,,,,False,
+1006,BluzelleToken,0.0,0.0,1.0,True,False
+1007,ProxyAdmin,0.0,0.0,0.0,False,False
+1008,no hex file,,,,False,
+1009,VraToken,0.0,0.0,0.0,False,False
+1010,LERC20MintableBurnable,1.0,0.0,1.0,True,False
+1011,Alltoscan,0.0,0.0,0.0,False,False
+1012,BITCOINBAM,0.0,0.0,0.0,False,False
+1013,BossToken,0.0,0.0,0.0,False,False
+1014,BugsCoin,1.0,0.0,0.0,True,False
+1015,no hex file,,,,False,
+1016,CashBackPro,0.0,0.0,0.0,False,False
+1017,no hex file,,,,False,
+1018,DaddyDoge,0.0,0.0,0.0,False,False
+1019,ElonXCat,0.0,0.0,0.0,False,False
+1020,BEP20UpgradeableProxy,0.0,0.0,0.0,False,False
+1021,HarryPotterObamaSonic10Inu,0.0,0.0,0.0,False,False
+1022,HawkToken,0.0,0.0,1.0,True,False
+1023,MyToken,0.0,0.0,0.0,False,False
+1024,no hex file,,,,False,
+1025,LooksCoin,1.0,0.0,0.0,True,False
+1026,no hex file,,,,False,
+1027,no hex file,,,,False,
+1028,SafeMoon,0.0,0.0,0.0,False,False
+1029,AdminUpgradeabilityProxy,0.0,0.0,0.0,False,False
+1030,no hex file,,,,False,
+1031,Trader,0.0,0.0,0.0,False,False
+1032,WolfSafePoorPeople,1.0,1.0,0.0,True,False
+1033,ApusClubToken,0.0,0.0,0.0,False,False
+1034,AtariToken,0.0,0.0,0.0,False,False
+1035,MiniMeTokenFactory,0.0,0.0,0.0,False,False
+1036,Bella,1.0,0.0,1.0,True,False
+1038,CellToken,0.0,0.0,0.0,False,False
+1039,no hex file,,,,False,
+1040,no hex file,,,,False,
+1041,GROK,0.0,0.0,1.0,True,False
+1042,HxroTokenContract,1.0,1.0,1.0,True,False
+1043,Landwolf,0.0,0.0,0.0,False,False
+1044,TaxableERC20,0.0,1.0,1.0,True,False
+1045,no hex file,,,,False,
+1046,no hex file,,,,False,
+1047,no hex file,,,,False,
+1048,MPSToken,0.0,0.0,0.0,False,False
+1049,NeosCredits,0.0,0.0,0.0,False,False
+1050,Token,0.0,0.0,0.0,False,False
+1051,RariToken,1.0,0.0,1.0,True,False
+1052,StandardERC20,0.0,0.0,0.0,False,False
+1053,REFUND,0.0,1.0,0.0,True,False
+1054,no hex file,,,,False,
+1055,RyuJin,1.0,0.0,0.0,True,False
+1056,SAN,1.0,1.0,1.0,True,False
+1057,no hex file,,,,False,
+1058,XDOGE,1.0,1.0,1.0,True,False
+1059,YEE,0.0,1.0,1.0,True,False
+1060,ZyptoToken,0.0,1.0,1.0,True,False
+1061,DHedgeTokenProxy,0.0,0.0,0.0,False,False
+1062,District0xNetworkToken,0.0,0.0,0.0,False,False

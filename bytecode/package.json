@@ -1,0 +1,17 @@
+{
+  "name": "rpd-external-bytecode",
+  "private": true,
+  "description": "solc-js releases used to rebuild the runtime bytecode of the external projects",
+  "dependencies": {
+    "s0426": "npm:solc@0.4.26",
+    "s0516": "npm:solc@0.5.16",
+    "s0517": "npm:solc@0.5.17",
+    "s0612": "npm:solc@0.6.12",
+    "s0706": "npm:solc@0.7.6",
+    "s0819": "npm:solc@0.8.19",
+    "s0820": "npm:solc@0.8.20",
+    "s0821": "npm:solc@0.8.21",
+    "s0824": "npm:solc@0.8.24",
+    "s0828": "npm:solc@0.8.28"
+  }
+}

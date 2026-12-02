@@ -1,0 +1,103 @@
+{
+ "codebert_revision": "3b0952feddeffad0063f274080e3c23d75e7eb39",
+ "files": {
+  "data/dataset.xlsx": "27da51d4f28b8bba73fc70c19dde48891e33741962531f4ea1865929789bb2a3",
+  "data/flatten_source_code_noheader.zip": "7f417bc029c7376a8d3213f97ff47a7f7f9dda1c07338bf341dbe7d7b7e03458",
+  "data/fold_assignment.json": "d73ec7c4f65d55dc94c1e0c42f8a5dd3167032c83fc3259aa920ea3b33881f67",
+  "data/obfuscated_contracts_noheader.zip": "599c269c3b10dbd1a2a15eb88e6bb3faedbd00fea86b26042fba163df17d3f3e",
+  "variants/nocomm/dataset.xlsx": "27da51d4f28b8bba73fc70c19dde48891e33741962531f4ea1865929789bb2a3",
+  "variants/nocomm/flatten_source_code_noheader.zip": "9cb4c8eef35a18d994b91be81aec5248607725de3316a73567a05ae41277dc24",
+  "variants/nocomm/fold_assignment.json": "d73ec7c4f65d55dc94c1e0c42f8a5dd3167032c83fc3259aa920ea3b33881f67",
+  "variants/nocomm/obfuscated_contracts_noheader.zip": "852be3fcc8230a73fa1bca2f2014212c2f5161e51aae585cd117ae86e2cd3b18",
+  "variants/original/dataset.xlsx": "27da51d4f28b8bba73fc70c19dde48891e33741962531f4ea1865929789bb2a3",
+  "variants/original/flatten_source_code_noheader.zip": "930ccffce15c9cee92cddbe916356a64824253eddc0751427b44be248e7e57f5",
+  "variants/original/fold_assignment.json": "d73ec7c4f65d55dc94c1e0c42f8a5dd3167032c83fc3259aa920ea3b33881f67",
+  "variants/original/obfuscated_contracts_noheader.zip": "1cc5aacba3f3e605d0daf61cd8289e2856373bf586fe92e72c218f231a6c9f59",
+  "variants/nocommstr/dataset.xlsx": "27da51d4f28b8bba73fc70c19dde48891e33741962531f4ea1865929789bb2a3",
+  "variants/nocommstr/flatten_source_code_noheader.zip": "3e115184685426081f73587b182a014df7c092ee1961ddbc4f1d5e8c92f77564",
+  "variants/nocommstr/fold_assignment.json": "d73ec7c4f65d55dc94c1e0c42f8a5dd3167032c83fc3259aa920ea3b33881f67",
+  "variants/nocommstr/obfuscated_contracts_noheader.zip": "65dce2c2fff336d4164f0b2472601ed0c2fd7adee4a8a32117253f52f3573623",
+  "scripts/codebert_fullcontract_cv.py": "4ff8ae8dcb72e031d283d7a8d75729e6ad147e1060b5ea556c2a3c2eb5ea8bc3",
+  "scripts/eval_variants.py": "e4f1a17cb9cda866a3de3847477bc2af5ef3b9e9d5183c1ebe2377d44a33db7c",
+  "scripts/make_variants.py": "f15e7d81b99c9bfec2e8a53c2fb3c152951edfead917323e5eb49f73afa6655b",
+  "scripts/record_environment.py": "9b2a8cbb5368846d0573698b0fa9dfcd817003d425781dd52349a798f83640cb",
+  "crpwarner/crpwarner_results_clean.csv": "d09e3f3c2d0f7a91d82ec05ec967f3d45914041854ad83684e0656080ee074f0",
+  "crpwarner/crpwarner_results_obfuscated.csv": "b9946793294f22390dfde822d59cef3e84bf4df3f8f12fb69a401b7144cd8627",
+  "forta_rules/forta_rules.py": "866a333d0ba94d39fdd2012a286c29681777233f12f7c96074cd63b24aeefe10",
+  "codebert_released/codebert_fullcv_probs.csv": "2d1cbeeac595d6ac6f62d316b4b918607ce0895000d53f950cd083147d8cd836"
+ },
+ "sessions": [
+  {
+   "recorded_at": "2026-11-28T11:13:27+00:00",
+   "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "huggingface_hub": "1.33.0",
+    "cuda": "13.0",
+    "cudnn": 92800,
+    "gpu": "NVIDIA L4"
+   },
+   "plan": "nocommstr:42,1,2,3,4;nocomm:42,1,2,3,4;original:42,1,2,3,4"
+  },
+  {
+   "recorded_at": "2026-11-28T15:02:08+00:00",
+   "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "huggingface_hub": "1.33.0",
+    "cuda": "13.0",
+    "cudnn": 92800,
+    "gpu": "NVIDIA L4"
+   },
+   "plan": "nocommstr:42,1,2,3,4"
+  },
+  {
+   "recorded_at": "2026-11-29T08:25:24+00:00",
+   "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "huggingface_hub": "1.33.0",
+    "cuda": "13.0",
+    "cudnn": 92800,
+    "gpu": "Tesla T4"
+   },
+   "plan": "original:42,1,2,3,4"
+  },
+  {
+   "recorded_at": "2026-11-29T15:41:20+00:00",
+   "versions": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.22.1",
+    "tokenizers": "0.23.3",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "huggingface_hub": "1.33.0",
+    "cuda": "13.0",
+    "cudnn": 92800,
+    "gpu": "NVIDIA L4"
+   },
+   "plan": "original:42,1,2,3,4"
+  }
+ ]
+}

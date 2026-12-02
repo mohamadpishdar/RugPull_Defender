@@ -1,0 +1,43 @@
+{
+ "projects": 954,
+ "rug_pulls": 565,
+ "legitimate": 389,
+ "chains": {
+  "ETH": 604,
+  "BSC": 305,
+  "POLYGON": 24,
+  "ARBI": 12,
+  "FANTOM": 4,
+  "BASE": 2,
+  "CRONO": 1,
+  "FTM": 1,
+  "SNOW": 1
+ },
+ "start_years": {
+  "2002": 1,
+  "2013": 1,
+  "2014": 3,
+  "2015": 4,
+  "2016": 3,
+  "2017": 37,
+  "2018": 53,
+  "2019": 39,
+  "2020": 77,
+  "2021": 241,
+  "2022": 150,
+  "2023": 225,
+  "2024": 119,
+  "2025": 1
+ },
+ "with_bytecode": 914,
+ "near_duplicate_groups": 626,
+ "groups_with_more_than_one": 106,
+ "contracts_in_such_groups": 434,
+ "largest_group": 27,
+ "groups_with_both_labels": 21,
+ "share_comments_strings_identical_after_renaming": 0.6708595387840671,
+ "crpwarner_timeouts": {
+  "clean": 258,
+  "obfuscated": 262
+ }
+}
