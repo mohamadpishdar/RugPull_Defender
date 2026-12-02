@@ -1,6 +1,6 @@
 # Rug-Pull Defender
 
-Code, data and predictions for the paper *Rug-Pull Defender: Combining Source Code and Bytecode for Rug-Pull Detection Under Identifier Renaming* (Mohammad Pishdar, Fatemeh Shoaei, Bahar Kaviani and Bert Lagaisse).
+Code, data and predictions for the paper *Rug-Pull Defender: Combining Source Code and Bytecode for Rug-Pull Detection Under Identifier Renaming.
 
 Rug-Pull Defender scores a token contract with a TF-IDF model of its verified source code. When that score falls inside an uncertainty band, the detector also consults an opcode n-gram model of the compiled runtime bytecode and the retained CRPWarner flags, and blends the three. Identifiers, comments and string literals do not reach the opcode features, so the second model is almost unaffected when an attacker renames the contract or removes its comments. All settings are chosen on unmodified training code, and no renamed contract is used for training or tuning.
 
